@@ -1,0 +1,17 @@
+**/node_modules/
+**/target/
+**/.DS_Store
+**/.env
+**/.env.*
+**/*.log
+**/*.sqlite
+**/*.sqlite-*
+**/*.db
+**/*.db-*
+**/auth.json
+
+# Keep project checkouts, upstream theme sources and generated notes local.
+/packages/
+/dot_config/yazi/flavors/catppuccin/
+/obsidian-notes/daily-notes/
+/obsidian-notes/Unchecked-Ideas.md

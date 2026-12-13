@@ -1,0 +1,16 @@
+# Repository software and documentation are not home-directory dotfiles.
+Brewfile
+README.md
+LICENSE
+docs/
+packages/
+dot_config/yazi/flavors/catppuccin
+bootstrap.sh
+.gitignore
+# Machine-specific note content is not portable.
+obsidian-notes/daily-notes
+obsidian-notes/Unchecked-Ideas.md
+**/.DS_Store
+**/.claude
+**/.start
+**/.git
